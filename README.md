@@ -48,7 +48,7 @@ Visual output includes signal overlays and price charts using `matplotlib`.
 ## Installation & Usage
 
 ### 1. Clone the repo
-```bash
+```py
     git clone https://github.com/gem870/simple-trading-bot.git
     cd Trading-bot
     pip install -r requirements.txt
