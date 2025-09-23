@@ -1,7 +1,7 @@
 # Trading Bot  
 ***Moving Average Crossover Strategy***
 
-Welcome to **Simple Trading Bot**, a modular, backtestable trading framework built in Python. This project showcases algorithmic strategy design, performance tracking, and real-time simulation — perfect for demonstrating trading logic, data handling, and system architecture.
+Welcome to **Simple Trading Bot**, a modular, backtestable trading framework built in Python. This project showcases algorithmic strategy design, performance tracking, and real-time simulation, perfect for demonstrating trading logic, data handling, and system architecture.
 
 ---
 
